@@ -1,0 +1,32 @@
+# Gradle / Android build outputs
+.gradle/
+.gradle-home/
+build/
+app/build/
+
+# Local IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local secrets and signing files
+local.properties
+*.jks
+*.keystore
+keystore.properties
+
+# Runtime / generated data
+data/
+models/
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# Logs and temporary files
+*.log
+*.tmp
+
